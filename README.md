@@ -1,16 +1,46 @@
-# my_food_app
+# 🍔 Food Paradise - Flutter Food Delivery App
 
-A new Flutter project.
+Complete food delivery application built with Flutter and Provider state management.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+**Customer**
+- Browse menu by categories
+- Search items
+- Cart management
+- Promo codes
+- Order tracking
+- Order history
+- Ratings & reviews
 
-A few resources to get you started if this is your first Flutter project:
+**Admin**
+- Restaurant settings
+- Category management
+- Menu management
+- Order management
+- Delivery tracking
+- Promo code creation
+- Analytics dashboard
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Installation
+```bash
+git clone https://github.com/yourusername/food-paradise.git
+cd food-paradise
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Default Credentials
+
+**Admin:** Password `admin123`  
+**Customer:** Enter any name
+
+## Tech Stack
+
+- Flutter
+- Provider (State Management)
+- Material Design
+
+## License
+
+MIT License
